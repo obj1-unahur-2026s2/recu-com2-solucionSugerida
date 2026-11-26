@@ -1,5 +1,5 @@
 # Universidad nacional de Hurlingham
-## Programación con Objetos I
+## Programación con Objetos I - 2026c2
 ## Examen recuperatorio de parcial
 
 ## Criterio de evaluación
@@ -30,13 +30,11 @@ Toda app puede:
 - Usar a una persona específica dada, lo que provoca que la persona descuente de su energía el valor del impacto energético de la app.
 - Indicar si es adictiva o no. Una app es adictiva cuando su impacto energético es menor que 5 veces la rentabilidad de apps de su dueño.
 
->Nota: Tener en cuenta para su modelado los posibles cambios de requerimientos. Hoy se trata de dos únicos dueños, pero mañana podrían ser tres únicos dueños, y pasado 1 millón. El modelo de app que usted escriba debería seguir sirviendo de solución para cualquier cantidad de dueños sin hacer cambios (escalabilidad).
-
 Toda aplicación pertenece a alguna categoría de las siguientes (no se puede crear una "genérica"):
 
 ### Red social
 Son aplicaciones orientadas al entretenimiento y al consumo constante. De toda red social se conoce su coeficiente de adicción, que debe indicarse al crearla. Además tener en cuenta:
-- Una red social es inevitable si es adictiva y el poder de su dueño supera las 30 unidades.
+- Una red social es inevitable si es adictiva y su poder de retención supera las 30 unidades.
 - Se consideran adictivas si su coeficiente de adicción es mayor a cero.
 - Debe poder responder si es masiva, lo que sucede cuando supera los 2000 usuarios activos mensuales.
 - Cuando usa a una persona, luego de comportarse como cualquier aplicación, suma 1 a los usuarios activos mensuales y finalmente indica a la persona que libere dopamina (con un valor igual al producto entre su poder de retención y coeficiente de adicción). 

@@ -1,0 +1,37 @@
+import juanita.*
+
+describe "Juanita y sus aplicaciones" {
+
+  const redSocialMasiva = new RedSocial(poderDeRetencion = 30, duenio = peterMonthiel, usuariosActivosMensuales = 2000, coeficienteDeAdiccion = 0.5)
+  const redSocialNueva = new RedSocial(poderDeRetencion = 10, duenio = larryPagina, usuariosActivosMensuales = 300, coeficienteDeAdiccion = 0.5)
+
+  method initialize() {
+    juanita.instalarApps([redSocialMasiva, redSocialNueva])
+  }
+
+  test "Si Juanita instala ambas redes sociales, el impacto energético total es 80" {
+    assert.equals(80, juanita.impactoEnergeticoTotal())
+  }
+
+  test "Si Juanita instala ambas redes sociales y decide 'ser npc por un rato', entonces la primera red social es masiva" {
+    juanita.serNPCPorUnRato()
+    assert.that(redSocialMasiva.esMasiva())
+  }
+
+  test "Si Juanita instala ambas redes sociales y decide 'ser npc por un rato', luego no está feliz" {
+    juanita.serNPCPorUnRato()
+    assert.notThat(juanita.estaFeliz())
+  }
+
+  test "Dada una nueva herramienta de trabajo (800 usuarios, dueño Larry y poder de retención 30), si cambia sus usuarios a 1200 y su dueño a Peter, entonces la rentabilidad de apps de este último es 194" {
+    const herramienta = new HerramientaDeTrabajo(poderDeRetencion = 30, duenio = larryPagina, usuariosActivosMensuales = 800)
+    herramienta.establecerUsuariosMensuales(1200)
+    herramienta.cambiarDuenio(peterMonthiel)
+    assert.equals(194, peterMonthiel.rentabilidadDeApps())
+  }
+
+  test "Una herramienta de trabajo con 500 usuarios, dueño Peter y poder de retención 30 es adictiva" {
+    const herramienta = new HerramientaDeTrabajo(poderDeRetencion = 30, duenio = peterMonthiel, usuariosActivosMensuales = 500)
+    assert.that(herramienta.esAdictiva())
+  }
+}

@@ -1,4 +1,4 @@
-# Universidad nacional de Hurlingam
+# Universidad nacional de Hurlingham
 ## Programación con Objetos I
 ## Examen recuperatorio de parcial
 
